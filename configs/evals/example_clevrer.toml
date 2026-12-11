@@ -1,0 +1,17 @@
+# The full method as in the paper: the baseline A0, every run's record and E's feedback; 30-minute sessions of
+# Qwen3.8-Flash-Next served by vLLM (PHYSCODER_VLLM_URL, PHYSCODER_VLLM_KEY). `set` is a built list under $PHYSCODER_DATA/built/ (estimated Z, as in the paper).
+name = "example_clevrer"
+set = "clevrer"
+videos = ["video_12204"]
+repeats = 1
+baseline = true
+budget_s = 1500
+kill_s = 1800
+session_timeout_s = 1800
+workers = 1
+
+[[agents]]
+harness = "claude-code"
+backend = "vllm"
+model = "qwen3.8-flash-next"
+effort = "medium"

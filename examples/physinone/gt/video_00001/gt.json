@@ -1,0 +1,127 @@
+{
+ "case": "ObliqueProjectile_RollDownSlope__bg001__xPr6oc",
+ "fps": 35.714285714285715,
+ "n_frames": 72,
+ "n_obs": 72,
+ "labels": [
+  "golf_ball",
+  "simple_cola_can",
+  "shell",
+  "Rugs_Plane_001",
+  "chopping_board",
+  "SM_coffe_table_3_Plane_15"
+ ],
+ "bodies": [
+  "golf_ball",
+  "simple_cola_can"
+ ],
+ "support": "SM_coffe_table_3_Plane_15",
+ "sizes": {
+  "golf_ball": 0.09842525124549864,
+  "simple_cola_can": 0.20389407558623135
+ },
+ "collisions": [
+  {
+   "pair": [
+    "chopping_board",
+    "simple_cola_can"
+   ],
+   "t": 0.224
+  },
+  {
+   "pair": [
+    "chopping_board",
+    "golf_ball"
+   ],
+   "t": 0.33599999999999997
+  },
+  {
+   "pair": [
+    "golf_ball",
+    "shell"
+   ],
+   "t": 0.5599999999999999
+  },
+  {
+   "pair": [
+    "Rugs_Plane_001",
+    "golf_ball"
+   ],
+   "t": 0.5599999999999999
+  },
+  {
+   "pair": [
+    "chopping_board",
+    "simple_cola_can"
+   ],
+   "t": 0.5599999999999999
+  },
+  {
+   "pair": [
+    "Rugs_Plane_001",
+    "simple_cola_can"
+   ],
+   "t": 0.896
+  },
+  {
+   "pair": [
+    "Rugs_Plane_001",
+    "simple_cola_can"
+   ],
+   "t": 1.3439999999999999
+  },
+  {
+   "pair": [
+    "shell",
+    "simple_cola_can"
+   ],
+   "t": 1.456
+  }
+ ],
+ "extrinsics": [
+  [
+   -0.5707650013385023,
+   0.8211134594238846,
+   -1.220355913343442e-16,
+   0.7560081091644648
+  ],
+  [
+   0.699545554565669,
+   0.48626181291457615,
+   -0.5236272208245484,
+   -0.5811121630689551
+  ],
+  [
+   -0.42995735873975915,
+   -0.29886809139479964,
+   -0.8519474946330671,
+   3.832471685076517
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "intrinsics": [
+  [
+   424.24242424242425,
+   0.0,
+   279.5
+  ],
+  [
+   0.0,
+   424.24242424242425,
+   279.5
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "support_level": true,
+ "unfit": {},
+ "uneven_ground_m": null
+}

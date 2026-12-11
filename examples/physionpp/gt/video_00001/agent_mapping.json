@@ -1,0 +1,57 @@
+{
+ "rule": "clip IoU over the observations, one-to-one (Hungarian), matched if at least 0.5; a track covering several touching static truth entries is matched to their union",
+ "agent_to_truth": {
+  "o7_red_cube": {
+   "truth": [
+    "cube_2"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.974
+  },
+  "o6_yellow_wooden_plank": {
+   "truth": [
+    "cube_1"
+   ],
+   "truth_role": [
+    "static"
+   ],
+   "clip_iou": 0.99
+  },
+  "o4_dark_house_shaped_prism": {
+   "truth": [
+    "cube_4",
+    "triangular_prism_3"
+   ],
+   "truth_role": [
+    "static",
+    "static"
+   ],
+   "clip_iou": 0.987
+  },
+  "o5_dark_wedge_ramp": {
+   "truth": [
+    "triangular_prism_5"
+   ],
+   "truth_role": [
+    "static"
+   ],
+   "clip_iou": 0.981
+  },
+  "ground": {
+   "truth": [
+    "floor"
+   ],
+   "truth_role": [
+    "support"
+   ],
+   "clip_iou": 0.949
+  }
+ },
+ "truth_missed": [],
+ "agent_extra": [
+  "o2_white_left_wall",
+  "o3_gray_right_wall"
+ ]
+}

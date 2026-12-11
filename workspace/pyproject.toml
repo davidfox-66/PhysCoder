@@ -1,0 +1,32 @@
+[project]
+name = "physcoder"
+version = "0.0.0"
+description = "PhysCoder: the fixed harness and the editable library of methods"
+requires-python = "==3.11.*"
+# The versions setup_env.sh installs in the `physcoder` conda env (Python 3.11).
+# torch is the +cu130 build; nvdiffrast is built from source. Install those two by hand.
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.17.1",
+    "torch==2.11.0",
+    "nvdiffrast==0.4.0",
+    "cmaes==0.13.1",
+    "open3d==0.20.0",
+    "scikit-learn==1.8.0",
+    "trimesh==4.11.4",
+    "pycocotools==2.0.11",
+    "opencv-python==4.11.0.86",
+    "pillow==12.1.1",
+    "coacd==1.0.14",
+    "pyransac3d==0.7.0",
+    "mujoco==3.6.0",
+    "pandas==3.0.1",
+    "threadpoolctl==3.5.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = { find = { include = ["physcoder*"] } }

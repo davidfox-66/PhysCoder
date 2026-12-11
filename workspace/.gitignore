@@ -1,0 +1,9 @@
+# What a run writes in the workspace; never committed
+runs
+run.log
+results.tsv
+experiment.json
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
+scratch/

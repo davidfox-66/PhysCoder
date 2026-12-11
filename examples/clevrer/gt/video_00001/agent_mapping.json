@@ -1,0 +1,70 @@
+{
+ "rule": "clip IoU over the observations, one-to-one (Hungarian), matched if at least 0.5; a track covering several touching static truth entries is matched to their union",
+ "agent_to_truth": {
+  "o7_cyan_sphere": {
+   "truth": [
+    "cyan_metal_sphere"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.959
+  },
+  "o6_blue_cylinder": {
+   "truth": [
+    "blue_metal_cylinder"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.957
+  },
+  "o5_yellow_cylinder": {
+   "truth": [
+    "yellow_rubber_cylinder"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.955
+  },
+  "o3_gold_sphere": {
+   "truth": [
+    "brown_metal_sphere"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.941
+  },
+  "o4_brown_cylinder": {
+   "truth": [
+    "brown_metal_cylinder"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.947
+  },
+  "o2_red_cube": {
+   "truth": [
+    "red_metal_cube"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.919
+  },
+  "ground": {
+   "truth": [
+    "floor"
+   ],
+   "truth_role": [
+    "support"
+   ],
+   "clip_iou": 0.992
+  }
+ },
+ "truth_missed": [],
+ "agent_extra": []
+}

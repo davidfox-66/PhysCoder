@@ -1,0 +1,118 @@
+{
+ "case": "video_12204",
+ "fps": 35.714285714285715,
+ "n_frames": 128,
+ "n_obs": 72,
+ "labels": [
+  "cyan_metal_sphere",
+  "blue_metal_cylinder",
+  "yellow_rubber_cylinder",
+  "brown_metal_sphere",
+  "brown_metal_cylinder",
+  "red_metal_cube",
+  "floor"
+ ],
+ "bodies": [
+  "cyan_metal_sphere",
+  "blue_metal_cylinder",
+  "yellow_rubber_cylinder",
+  "brown_metal_sphere",
+  "brown_metal_cylinder",
+  "red_metal_cube"
+ ],
+ "support": "floor",
+ "sizes": {
+  "cyan_metal_sphere": 0.4,
+  "blue_metal_cylinder": 0.4,
+  "yellow_rubber_cylinder": 0.4,
+  "brown_metal_sphere": 0.4,
+  "brown_metal_cylinder": 0.4,
+  "red_metal_cube": 0.4
+ },
+ "collisions": [
+  {
+   "pair": [
+    "cyan_metal_sphere",
+    "yellow_rubber_cylinder"
+   ],
+   "t": 1.54
+  },
+  {
+   "pair": [
+    "blue_metal_cylinder",
+    "brown_metal_sphere"
+   ],
+   "t": 2.072
+  }
+ ],
+ "extrinsics": [
+  [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.49999999999999994,
+   0.0,
+   -0.8660254037844387,
+   0.0
+  ],
+  [
+   -0.8660254037844387,
+   0.0,
+   -0.49999999999999994,
+   5.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "intrinsics": [
+  [
+   525.0,
+   0.0,
+   239.5
+  ],
+  [
+   0.0,
+   525.0,
+   159.5
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "support_level": true,
+ "unfit": {},
+ "uneven_ground_m": null,
+ "proposal_iou": 0.942,
+ "official_collisions": [
+  {
+   "pair": [
+    "blue_metal_cylinder",
+    "cyan_metal_sphere"
+   ],
+   "t": 1.1480000000000001
+  },
+  {
+   "pair": [
+    "cyan_metal_sphere",
+    "yellow_rubber_cylinder"
+   ],
+   "t": 1.54
+  },
+  {
+   "pair": [
+    "blue_metal_cylinder",
+    "brown_metal_sphere"
+   ],
+   "t": 2.072
+  }
+ ]
+}

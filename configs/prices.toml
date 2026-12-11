@@ -1,0 +1,12 @@
+# List prices, USD per million tokens, by model id and token type. Costs are derived from stored tokens with this table, never from a
+# backend's own cost figure, so a change of price is a change here. `date` is when the prices were read.
+#
+# Qwen: served locally with vLLM, so these API prices are a reference only.
+date = "2026-11-01"
+
+[models."qwen3.8-flash-next"]
+input = 0.15
+output = 0.47
+cache_read = 0.016
+cache_write_5m = 0.20
+cache_write_1h = 0.20

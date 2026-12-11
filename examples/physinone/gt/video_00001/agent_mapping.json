@@ -1,0 +1,52 @@
+{
+ "rule": "clip IoU over the observations, one-to-one (Hungarian), matched if at least 0.5; a track covering several touching static truth entries is matched to their union",
+ "agent_to_truth": {
+  "o7_white_pegged_cube": {
+   "truth": [
+    "simple_cola_can"
+   ],
+   "truth_role": [
+    "dynamic"
+   ],
+   "clip_iou": 0.697
+  },
+  "o3_smooth_pale_slab": {
+   "truth": [
+    "chopping_board"
+   ],
+   "truth_role": [
+    "static"
+   ],
+   "clip_iou": 0.984
+  },
+  "o2_rough_stone_slab": {
+   "truth": [
+    "SM_coffe_table_3_Plane_15"
+   ],
+   "truth_role": [
+    "support"
+   ],
+   "clip_iou": 0.948
+  }
+ },
+ "truth_missed": [
+  {
+   "truth": "golf_ball",
+   "role": "dynamic"
+  },
+  {
+   "truth": "shell",
+   "role": "static"
+  },
+  {
+   "truth": "Rugs_Plane_001",
+   "role": "static"
+  }
+ ],
+ "agent_extra": [
+  "ground",
+  "o4_wooden_chair",
+  "o5_red_object",
+  "o6_orange_ball"
+ ]
+}
