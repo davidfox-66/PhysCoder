@@ -33,7 +33,7 @@
   .btn svg { width: 18px; height: 18px; fill: currentColor; }
   section { padding: 28px 0; }
   h2 { font-size: 26px; text-align: center; margin: 0 0 18px; }
-  .teaser img, .method img { width: 100%; height: auto; display: block; }
+  .teaser img, .teaser video, .method img { width: 100%; height: auto; display: block; }
   .caption { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
   .abstract p { text-align: justify; hyphens: auto; }
   table { border-collapse: collapse; margin: 0 auto; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -111,7 +111,7 @@
 </nav>
 
 <section class="wrap wide teaser">
-  <img src="static/images/teaser.jpg" alt="PhysCoder overview: low-level visual features of a video, the reconstruction algorithm the agent edits, and the simulation compared with the video frame by frame." width="2400" height="806">
+  <video src="static/videos/tldr.mp4" poster="static/videos/tldr.jpg" controls playsinline preload="metadata" width="1920" height="1080" aria-label="PhysCoder overview video: low-level visual features of a video, the reconstruction algorithm the agent edits, the simulation compared with the video frame by frame, and results."></video>
   <p class="caption"><b>PhysCoder converts a monocular video into a physics simulation by refining a reconstruction algorithm for that video.</b>
   A coding agent edits the algorithm, runs it, and compares the simulation with the video's low-level features (top: video; bottom: simulation;
   middle: per-frame comparison, summed into the score <i>e</i>). Here, the agent refits the dynamics of each group of interacting balls on its own before jointly refining them, in a coarse to fine approach.</p>
